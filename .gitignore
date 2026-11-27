@@ -1,0 +1,4 @@
+*.class
+build_pkg/
+dist_app/
+manifest.txt
